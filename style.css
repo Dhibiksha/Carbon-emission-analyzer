@@ -1,0 +1,142 @@
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #e0f2fe);
+    margin: 0;
+    padding: 0;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.header img{
+    border-radius: 10px;
+}
+.container{
+    width: 80%;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #A5D6A7;
+}
+
+h1{
+    text-align: center;
+    color: #A5D6A7;
+}
+
+h2{
+    color: #A5D6A7;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td{
+    border: 1px #A5D6A7;
+}
+
+th{
+    background-color: #A5D6A7;
+    color: white;
+    padding: 12px;
+}
+input,
+select {
+    padding: 10px;
+    width: 180px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.delete-btn{
+    text-decoration:none;
+    font-size:20px;
+}
+
+.delete-btn:hover{
+    color:red;
+}
+td{
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even){
+    background-color: #f8fafc;
+}
+
+.result-box{
+    background: #eff6ff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.result-box p{
+    font-size: 18px;
+}
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f8f4;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:#2d6a4f;
+}
+
+.cards{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    justify-content: space-between;
+}
+
+.card{
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card h3{
+    color:#2d6a4f;
+}
+
+.card p{
+    font-size:24px;
+    font-weight:bold;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+th{
+    background:#2d6a4f;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f2f2f2;
+}

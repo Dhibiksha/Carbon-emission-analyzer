@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CO2 Analyzer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>CO2 Emission Analysis System</h1>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Total Carbon</h3>
+        <p>{{ total_carbon }} kg CO₂</p>
+    </div>
+
+    <div class="card">
+        <h3>Electricity Usage</h3>
+        <p>{{ total_electricity }} kWh</p>
+    </div>
+
+    <div class="card">
+        <h3>Waste Generated</h3>
+        <p>{{ total_waste }} kg</p>
+    </div>
+
+</div>
+</body>
+    <form method="POST">
+        <select name="month" required>
+        <option value="">Select Month</option>
+        <option>January</option>
+        <option>February</option>
+        <option>March</option>
+        <option>April</option>
+        <option>May</option>
+        <option>June</option>
+        <option>July</option>
+        <option>August</option>
+        <option>September</option>
+        <option>October</option>
+        <option>November</option>
+        <option>December</option>
+    </select>
+
+    <select name="area" required>
+    <option value="">Select Area</option>
+    <option>Academic Buildings</option>
+    <option>Hostel</option>
+    <option>Ground</option>
+    <option>Learning Centre</option>
+    <option>Cafetaria</option>
+    <option>Labs</option>
+    <option>Parking Area</option>
+    <option>Research Park</option>
+</select>
+    <input type="number" name="electricity" placeholder="Electricity" required>
+
+    <input type="number" name="fuel" placeholder="Fuel" required>
+
+    <input type="number" name="waste" placeholder="Waste" required>
+
+    <button type="submit">Add Data</button>
+
+</form>
+<canvas id="carbonChart" style="display:none;"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Month</th>
+        <th>Area</th>
+        <th>Electricity(units)</th>
+        <th>Fuel(litre)</th>
+        <th>Waste(kg)</th>
+        <th>Carbon(kg CO2)</th>
+        <th>Delete</th>
+    </tr>
+
+    {% for row in data %}
+    <tr>
+        <td>{{ row[0] }}</td>
+        <td>{{ row[1] }}</td>
+        <td>{{ row[2] }}</td>
+        <td>{{ row[3] }}</td>
+        <td>{{ row[4] }}</td>
+        <td>{{ row[5] }}</td>
+        <td>{{ row[6] }}</td>
+        <td>
+    <a href="/delete/{{ row[0] }}" class="delete-btn">X</a>
+</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>
